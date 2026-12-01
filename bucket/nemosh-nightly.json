@@ -8,7 +8,8 @@
         "nemosh is a multicall binary: only the nemosh shim is installed, because two of its applets would shadow Windows commands of the same name and different meaning -- find.exe takes a literal string and a file, and sort.exe is not POSIX sort.",
         "Run 'nemosh --list' to see the bundled applets, and 'nemosh --help' for the command line.",
         "Like a POSIX shell's, the rc file and history stay in your home directory: ~/.nemoshrc and ~/.nemosh_history. Completion specs are kept in %USERPROFILE%\\.config\\nemosh\\completions (XDG_CONFIG_HOME moves them).",
-        "Completion specs in %APPDATA%\\nemosh\\completions, and history that nightlies 1.5.2 and 1.5.3 left in .local\\state\\nemosh, keep working from there. To move them, close the other nemosh windows and run 'nemosh --migrate --dry-run', then 'nemosh --migrate'."
+        "Completion specs in %APPDATA%\\nemosh\\completions, and history that nightlies 1.5.2 and 1.5.3 left in .local\\state\\nemosh, keep working from there. To move them, close the other nemosh windows and run 'nemosh --migrate --dry-run', then 'nemosh --migrate'.",
+        "Windows Terminal lists a 'nemosh nightly' profile once it starts again. Installing runs 'nemosh --terminal-profile', which adds it as a fragment without touching settings.json, and uninstalling removes it; 'nemosh --terminal-profile --remove' removes it by hand until the next update."
     ],
     "architecture": {
         "64bit": {
@@ -28,6 +29,14 @@
         }
     },
     "bin": "nemosh.exe",
+    "post_install": [
+        "$terminal = @('--terminal-profile'); if ($global) { $terminal += '--all-users' }",
+        "if ((& \"$dir\\nemosh.exe\" --help) -match '--terminal-profile') { & \"$dir\\nemosh.exe\" @terminal }"
+    ],
+    "pre_uninstall": [
+        "$terminal = @('--terminal-profile', '--remove'); if ($global) { $terminal += '--all-users' }",
+        "if ((& \"$dir\\nemosh.exe\" --help) -match '--terminal-profile') { & \"$dir\\nemosh.exe\" @terminal }"
+    ],
     "checkver": {
         "script": [
             "$headers = @{ Accept = 'application/vnd.github+json' }",
