@@ -1,5 +1,5 @@
 {
-    "version": "0.0.354-main-0c4ede35c17c",
+    "version": "0.0.355-main-568d4cdfdde6",
     "description": "Anima, a formally verified systems and UML modeling language: checker, bytecode VM, native compiler and language server in one executable. Nightly build from main.",
     "homepage": "https://github.com/xiongnemo/anima",
     "license": "Unknown",
@@ -10,12 +10,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/xiongnemo/anima/releases/download/v0.0.354-main-0c4ede35c17c/anima_v0.0.354-main-0c4ede35c17c_windows_amd64.zip",
-            "hash": "36daf1a48b578911690da1716f893da1ec3571701e77a78ce5bbc7e50845a79c"
+            "url": "https://github.com/xiongnemo/anima/releases/download/v0.0.355-main-568d4cdfdde6/anima_v0.0.355-main-568d4cdfdde6_windows_amd64.zip",
+            "hash": "eb1c96fd985f72f29a667f83f892c1705c191f345865d06c26516a356abbe2c9"
         },
         "arm64": {
-            "url": "https://github.com/xiongnemo/anima/releases/download/v0.0.354-main-0c4ede35c17c/anima_v0.0.354-main-0c4ede35c17c_windows_arm64.zip",
-            "hash": "acb303b69601bb6f2ba02b9f284b6d8d49b2f2ea12fc5efb0c9cfe96afbecef1"
+            "url": "https://github.com/xiongnemo/anima/releases/download/v0.0.355-main-568d4cdfdde6/anima_v0.0.355-main-568d4cdfdde6_windows_arm64.zip",
+            "hash": "5ff70895c65cdedf00b52ac685c587ced2d781027679e4eec20aed5e5733a76d"
         }
     },
     "bin": "anima.exe",
