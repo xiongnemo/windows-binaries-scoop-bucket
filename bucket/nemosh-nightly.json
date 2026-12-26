@@ -1,5 +1,5 @@
 {
-    "version": "1.9.24-master-f7b44f18c54f",
+    "version": "1.9.25-master-17308ec18ecb",
     "description": "A native Windows-first, BusyBox-style POSIX shell and utility bundle. Nightly build from master.",
     "homepage": "https://github.com/xiongnemo/nemosh",
     "license": "Apache-2.0",
@@ -13,19 +13,19 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/xiongnemo/nemosh/releases/download/v1.9.24-master-f7b44f18c54f/nemosh-v1.9.24-master-f7b44f18c54f-windows-amd64.zip",
-            "hash": "9f8b6e04c5665aed7dcc6e7e477438bab7330d5508813f6a3f685cb1eae10fdb",
-            "extract_dir": "nemosh-v1.9.24-master-f7b44f18c54f-windows-amd64"
+            "url": "https://github.com/xiongnemo/nemosh/releases/download/v1.9.25-master-17308ec18ecb/nemosh-v1.9.25-master-17308ec18ecb-windows-amd64.zip",
+            "hash": "aff2592d674ddf8309beaef942d0b789aa02d4d41938685bd12997122aa84699",
+            "extract_dir": "nemosh-v1.9.25-master-17308ec18ecb-windows-amd64"
         },
         "32bit": {
-            "url": "https://github.com/xiongnemo/nemosh/releases/download/v1.9.24-master-f7b44f18c54f/nemosh-v1.9.24-master-f7b44f18c54f-windows-386.zip",
-            "hash": "eeb3c267da8c3582d25ec6d7d1467b77065c8c3542126a16bee49581f623eb44",
-            "extract_dir": "nemosh-v1.9.24-master-f7b44f18c54f-windows-386"
+            "url": "https://github.com/xiongnemo/nemosh/releases/download/v1.9.25-master-17308ec18ecb/nemosh-v1.9.25-master-17308ec18ecb-windows-386.zip",
+            "hash": "b735816e31abacc584b1610c79c9f86399a0e3bf8314331b2b4fdd11b55f59d2",
+            "extract_dir": "nemosh-v1.9.25-master-17308ec18ecb-windows-386"
         },
         "arm64": {
-            "url": "https://github.com/xiongnemo/nemosh/releases/download/v1.9.24-master-f7b44f18c54f/nemosh-v1.9.24-master-f7b44f18c54f-windows-arm64.zip",
-            "hash": "66b60ce51089aa4540ef9aa721520577c68827a46399a2a33e86b2dfa3259e79",
-            "extract_dir": "nemosh-v1.9.24-master-f7b44f18c54f-windows-arm64"
+            "url": "https://github.com/xiongnemo/nemosh/releases/download/v1.9.25-master-17308ec18ecb/nemosh-v1.9.25-master-17308ec18ecb-windows-arm64.zip",
+            "hash": "122e039fdd252e074e30a28a4bc7514785f39c5441c79c3f9b29348b62091eb3",
+            "extract_dir": "nemosh-v1.9.25-master-17308ec18ecb-windows-arm64"
         }
     },
     "bin": "nemosh.exe",
