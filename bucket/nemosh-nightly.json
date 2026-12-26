@@ -1,5 +1,5 @@
 {
-    "version": "1.9.37-master-ceed6085a17e",
+    "version": "1.9.38-master-ddadae069872",
     "description": "A native Windows-first, BusyBox-style POSIX shell and utility bundle. Nightly build from master.",
     "homepage": "https://github.com/xiongnemo/nemosh",
     "license": "Apache-2.0",
@@ -13,19 +13,19 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/xiongnemo/nemosh/releases/download/v1.9.37-master-ceed6085a17e/nemosh-v1.9.37-master-ceed6085a17e-windows-amd64.zip",
-            "hash": "cd429c1ce53e7abe540f351e5448c526996a961843eb29514447a1008a22111b",
-            "extract_dir": "nemosh-v1.9.37-master-ceed6085a17e-windows-amd64"
+            "url": "https://github.com/xiongnemo/nemosh/releases/download/v1.9.38-master-ddadae069872/nemosh-v1.9.38-master-ddadae069872-windows-amd64.zip",
+            "hash": "0a09d161b2f53d5ae41663ba1c3cbf25ead5dd1f64fa608b8fa2dc54a5912328",
+            "extract_dir": "nemosh-v1.9.38-master-ddadae069872-windows-amd64"
         },
         "32bit": {
-            "url": "https://github.com/xiongnemo/nemosh/releases/download/v1.9.37-master-ceed6085a17e/nemosh-v1.9.37-master-ceed6085a17e-windows-386.zip",
-            "hash": "870df3f551d1a509c5637e288dd46da5da099887de0c6560cac1746b85debbee",
-            "extract_dir": "nemosh-v1.9.37-master-ceed6085a17e-windows-386"
+            "url": "https://github.com/xiongnemo/nemosh/releases/download/v1.9.38-master-ddadae069872/nemosh-v1.9.38-master-ddadae069872-windows-386.zip",
+            "hash": "5bc31e473f05fa9d1c2c33978a66cd53349c55256538094b6e5e3132c538b363",
+            "extract_dir": "nemosh-v1.9.38-master-ddadae069872-windows-386"
         },
         "arm64": {
-            "url": "https://github.com/xiongnemo/nemosh/releases/download/v1.9.37-master-ceed6085a17e/nemosh-v1.9.37-master-ceed6085a17e-windows-arm64.zip",
-            "hash": "bf4b0417969a924fe37d05feb804eacbb452eee86e4929a02565959fe23083e3",
-            "extract_dir": "nemosh-v1.9.37-master-ceed6085a17e-windows-arm64"
+            "url": "https://github.com/xiongnemo/nemosh/releases/download/v1.9.38-master-ddadae069872/nemosh-v1.9.38-master-ddadae069872-windows-arm64.zip",
+            "hash": "5664d8b7db8d55bfa07d0f236010d8a5110a9d32080d85190bd745eebb0f4da2",
+            "extract_dir": "nemosh-v1.9.38-master-ddadae069872-windows-arm64"
         }
     },
     "bin": "nemosh.exe",
